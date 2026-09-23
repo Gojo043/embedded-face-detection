@@ -31,6 +31,8 @@ import numpy as np
 from .haar_5pt import Haar5ptDetector, align_face_5pt
 
 
+import utils.transport
+import utils.session
 def _put_text(
     img,
     text: str,
